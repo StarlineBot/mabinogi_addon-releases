@@ -1,6 +1,6 @@
 {
-  "version": "0.79.0",
-  "url": "https://github.com/StarlineBot/mabinogi_addon-releases/releases/download/v0.79.0/mabinogi-addon.exe",
-  "sha256": "4e8b204bd1f4e276a204f73bd68939fb5e892dcb03d58cf8b063313e427ecd51",
-  "size": 603840490
+  "version": "0.79.1",
+  "url": "https://github.com/StarlineBot/mabinogi_addon-releases/releases/download/v0.79.1/mabinogi-addon.exe",
+  "sha256": "dda72f97687332aa6cc2917a57a619d85568cad142ec74accd7988e0e207620a",
+  "size": 603853348
 }
